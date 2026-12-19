@@ -1,14 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg width="32" height="32" version="1.1" viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg" xmlns:cc="http://creativecommons.org/ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:xlink="http://www.w3.org/1999/xlink">
- <metadata>
-  <rdf:RDF>
-   <cc:Work rdf:about="">
-    <dc:format>image/svg+xml</dc:format>
-    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:title/>
-   </cc:Work>
-  </rdf:RDF>
- </metadata>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:cc="http://creativecommons.org/ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:xlink="http://www.w3.org/1999/xlink" width="32" height="32" version="1.1" viewBox="0 0 32 32">
  <defs>
   <linearGradient id="l" x2="0" y1="24" y2="8" gradientUnits="userSpaceOnUse" xlink:href="#a"/>
   <linearGradient id="k" x2="0" y1="532.8" y2="526.8" gradientTransform="translate(-384.57,-515.8)" gradientUnits="userSpaceOnUse" xlink:href="#b"/>
@@ -47,9 +37,8 @@
    <stop stop-color="#d3d3d3" offset="0"/>
    <stop stop-color="#fcf9f9" offset="1"/>
   </linearGradient>
- </defs>
- <rect x="1" y=".99997" width="30" height="30" rx="8" ry="8" fill="url(#linearGradient863)"/>
- <g stroke-linecap="square">
+ <filter id="uSh" x="-20%" y="-20%" width="140%" height="150%" color-interpolation-filters="sRGB"><feDropShadow dx="0" dy="0.6000" stdDeviation="0.5000" flood-color="#0b1b2b" flood-opacity="0.28"/></filter></defs>
+ <g filter="url(#uSh)"><g stroke-linecap="square">
   <g stroke-width=".1">
    <path d="m10 8c-3.3137 0-6 2.6863-6 6l-0.94141 7.5254c-0.038443 0.15529-0.058114 0.31463-0.058594 0.47461 0 1.1046 0.89543 2 2 2 0.59429-5.5e-4 1.1576-0.26536 1.5371-0.72266l0.00195 0.0039 2.8789-3.3105c0.1917 0.01847 0.38548 0.0293 0.58203 0.0293 1.1777-0.0012 2.3291-0.34898 3.3105-1h5.3789c0.98145 0.65102 2.1328 0.99881 3.3105 1 0.19655 0 0.39033-0.01083 0.58203-0.0293l2.8789 3.3105 2e-3 -0.0039c0.37951 0.45729 0.94282 0.72211 1.5371 0.72266 1.1046 0 2-0.89543 2-2-4.79e-4 -0.15998-0.02015-0.31932-0.05859-0.47461l-0.94146-7.5254c0-3.3137-2.6863-6-6-6h-12z" filter="url(#n)" opacity=".25"/>
    <path d="m4 14-0.94141 7.5254c-0.038443 0.15529-0.058114 0.31463-0.058594 0.47461 0 1.1046 0.89543 2 2 2 0.59429-5.5e-4 1.1576-0.26536 1.5371-0.72266l0.00195 0.0039 5.4609-6.2812zm24 0-8 3 5.4609 6.2812 2e-3 -0.0039c0.37951 0.45729 0.94277 0.7221 1.5371 0.72265 1.1046 0 2-0.89543 2-2-4.79e-4 -0.15998-0.02015-0.31932-0.05859-0.47461z" fill="url(#l)"/>
@@ -65,4 +54,4 @@
   <path d="m13 18a0.99999 0.99999 0 0 0-1 1 0.99999 0.99999 0 0 0 1 1 0.99999 0.99999 0 0 0 1-1 0.99999 0.99999 0 0 0-1-1zm6 0a1 1 0 0 0-1 1 1 1 0 0 0 1 1 1 1 0 0 0 1-1 1 1 0 0 0-1-1z" fill="url(#h)" stroke-width=".1"/>
   <path d="m15.5 15c-0.27614 0-0.5-0.22386-0.5-0.5s0.22386-0.5 0.5-0.5 0.5 0.22386 0.5 0.5-0.22386 0.5-0.5 0.5zm1.5-1-0.70703-0.70703 1.293-1.293-1.293-1.293 0.70703-0.70703 2 2-0.70703 0.70703zm-2.5-1c-0.27614 0-0.49999-0.22386-0.5-0.5 1e-5 -0.27614 0.22386-0.5 0.5-0.5s0.49999 0.22386 0.5 0.5c-1e-5 0.27614-0.22386 0.5-0.5 0.5zm1-2c-0.27614 0-0.5-0.22386-0.5-0.5s0.22386-0.5 0.5-0.5 0.5 0.22386 0.5 0.5-0.22386 0.5-0.5 0.5z" fill="url(#g)" stroke-width=".1"/>
  </g>
-</svg>
+</g></svg>

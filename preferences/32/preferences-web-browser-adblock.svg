@@ -1,1 +1,57 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="32" height="32" viewBox="0 0 32 32"><defs><linearGradient xlink:href="#a" id="c" x2="0" y1="27" y2="9" gradientTransform="translate(-2.941)" gradientUnits="userSpaceOnUse"/><linearGradient id="a"><stop style="stop-color:#2e3436"/><stop offset="1" style="stop-color:#555753"/></linearGradient><linearGradient id="b" x1="7.937" x2="7.937" y1="15.081" y2="1.852" gradientTransform="translate(.001 .015)scale(1.88973)" gradientUnits="userSpaceOnUse"><stop offset="0" style="stop-color:#8e8d92;stop-opacity:1"/><stop offset="1" style="stop-color:#b3b2b6;stop-opacity:1"/></linearGradient></defs><image xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAB8AAAAfCAYAAAAfrhY5AAAACXBIWXMAAA7DAAAOwwHHb6hkAAAA GXRFWHRTb2Z0d2FyZQB3d3cuaW5rc2NhcGUub3Jnm+48GgAAAPdJREFUSMftl7GuwjAMRY9NXlk6 8P9fycBCaWsGbJTmwQIkMORKVqWo6rm+zWCLmVFKRATI61VZlD0ASXkmIjsgAXtgAHZvwBdgAs7A bGbLQ7h3m4DR6++DnV+Ak9ccKaTsxQQcHJzehJaKNBNwdDNoFnXZ8Scl/t0RGJ13g2dxJ+pqw1ER Ub9cNTp+lsBeRFT9YGgAzg0MgARcG8M14DQE5wbuF+4r6vAO7/AO7/CqcGvMtYAbsDY0cOcFfGoM nwBTM1t9rr40MBBj9NnM1vjnc8zUleEbjnLbZZZsqK+RwGZxiM0lFa6O/qy6sfzWrlZzS/VL/U9X YfxzIl867ocAAAAASUVORK5CYII=" width="31" height="31" x=".5" y="1" preserveAspectRatio="none" style="image-rendering:optimizeQuality"/><rect width="28" height="28" x="2" y="2" rx="7" ry="7" style="fill:url(#b);stroke-width:.499982"/><path d="M3 11v12.021A5.966 5.966 0 0 0 8.979 29h14.043A5.966 5.966 0 0 0 29 23.021V11Z" style="fill:#fff;fill-rule:evenodd;stroke-linecap:round;stroke-linejoin:round;paint-order:stroke fill markers"/><path d="M9 2C5.122 2 2 5.122 2 9v1h28V9c0-3.878-3.122-7-7-7Z" style="opacity:.35;fill:#fff;fill-rule:evenodd;stroke-linecap:round;stroke-linejoin:round;paint-order:stroke fill markers"/><path d="M9 2C5.122 2 2 5.122 2 9v14c0 3.878 3.122 7 7 7h14c3.878 0 7-3.122 7-7V9c0-3.878-3.122-7-7-7Zm0 .5h14c3.601 0 6.5 2.899 6.5 6.5v14c0 3.601-2.899 6.5-6.5 6.5H9A6.486 6.486 0 0 1 2.5 23V9c0-3.601 2.899-6.5 6.5-6.5" style="opacity:.15;fill:#fff;stroke-width:.499982"/><rect width="3" height="3" x="7" y="5" rx="1.5" ry="1.5" style="fill:#fff;fill-rule:evenodd;stroke-linecap:round;stroke-linejoin:round;paint-order:stroke fill markers"/><rect width="28" height="1" x="2" y="10" rx="0" ry="0" style="opacity:.15;fill:#000;fill-rule:evenodd;stroke-linecap:round;stroke-linejoin:round;paint-order:stroke fill markers"/><path d="M5 12v1h16.059v-1zm0 3v1h6v-1zm12 0c-1.108 0-2 .892-2 2v8c0 1.108.892 2 2 2h8c1.108 0 2-.892 2-2v-8c0-1.108-.892-2-2-2zm0 1h8c.554 0 1 .446 1 1v8l-3-3-3 3h-2l2-2-1-1-3 3v-8c0-.554.446-1 1-1m1.5 1c-.83 0-1.5.669-1.5 1.5s.67 1.5 1.5 1.5c.831 0 1.5-.669 1.5-1.5s-.669-1.5-1.5-1.5M5 18v1h8.059v-1zm0 3v1h7v-1zm0 3v1h8.059v-1z" style="color:#000;fill:url(#c);stroke-width:2"/><path d="M21.059 15a6 6 0 1 0-.001 12 6 6 0 0 0 0-12zm0 1a5 5 0 0 1 5 5c0 1.205-.445 2.295-1.155 3.158L17.9 17.154c.863-.71 1.953-1.154 3.158-1.154Zm-3.847 1.842 7.004 7.004c-.863.71-1.953 1.154-3.158 1.154a5 5 0 0 1-5-5c0-1.205.444-2.295 1.154-3.158" style="color:#000;fill:#da4453;stroke-width:2"/><path d="M21 15a6 6 0 1 0 0 12 6 6 0 0 0 0-12m0 1a5 5 0 0 1 5 5c0 1.205-.444 2.295-1.154 3.158l-7.004-7.004C18.706 16.444 19.795 16 21 16m-3.845 1.842 7.004 7.004C23.295 25.556 22.206 26 21 26a5 5 0 0 1-5-5c0-1.205.445-2.295 1.155-3.158" style="color:#000;fill:#da4453;stroke-width:2"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="64" height="64" viewBox="0 0 64 64">
+  <defs>
+    <filter id="deepin-browser64-a" width="126.7%" height="126.7%" x="-13.3%" y="-13.3%" filterUnits="objectBoundingBox">
+      <feOffset dy="1" in="SourceAlpha" result="shadowOffsetOuter1"/>
+      <feGaussianBlur in="shadowOffsetOuter1" result="shadowBlurOuter1" stdDeviation="1.5"/>
+      <feComposite in="shadowBlurOuter1" in2="SourceAlpha" operator="out" result="shadowBlurOuter1"/>
+      <feColorMatrix in="shadowBlurOuter1" result="shadowMatrixOuter1" values="0 0 0 0 0   0 0 0 0 0   0 0 0 0 0  0 0 0 0.2 0"/>
+      <feMerge>
+        <feMergeNode in="shadowMatrixOuter1"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <linearGradient id="deepin-browser64-c" x1="50%" x2="50%" y1="0%" y2="98.139%">
+      <stop offset="0%" stop-color="#FFF"/>
+      <stop offset="100%" stop-color="#EDEDED"/>
+    </linearGradient>
+    <rect id="deepin-browser64-b" width="60" height="60" x="0" y="0" rx="29.5"/>
+    <filter id="deepin-browser64-d" width="116.8%" height="117.8%" x="-8%" y="-8.9%" filterUnits="objectBoundingBox">
+      <feOffset dy="1" in="SourceAlpha" result="shadowOffsetOuter1"/>
+      <feGaussianBlur in="shadowOffsetOuter1" result="shadowBlurOuter1" stdDeviation="1"/>
+      <feColorMatrix in="shadowBlurOuter1" result="shadowMatrixOuter1" values="0 0 0 0 0   0 0 0 0 0.016769553   0 0 0 0 0.440387228  0 0 0 0.29 0"/>
+      <feMerge>
+        <feMergeNode in="shadowMatrixOuter1"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <linearGradient id="deepin-browser64-g" x1="36.116%" x2="81.488%" y1="9.879%" y2="45.888%">
+      <stop offset="0%" stop-color="#A05FF8"/>
+      <stop offset="100%" stop-color="#0BDCFF"/>
+    </linearGradient>
+    <path id="deepin-browser64-f" d="M43.2294894,0.345049387 C64.5949813,2.82612948 81.2437789,25.1451319 81.2437789,36.416447 C81.2437789,47.687762 73.0912982,76.1720939 49.3404158,72.4517615 C25.5895335,68.7314291 -15.7579276,58.9660602 6.41101626,54.7207518 C10.0206419,54.0295158 13.1933341,53.2337141 15.9721172,52.3432803 C16.8517674,52.4860608 17.7556421,52.5600917 18.6768077,52.5600917 C27.9686254,52.5600917 35.501132,45.0275852 35.501132,35.7357674 C35.501132,26.4439497 27.9686254,18.9114431 18.6768077,18.9114431 C14.0415013,18.9114431 9.84401752,20.7859845 6.80107639,23.8183474 L6.78431944,23.91267 C8.60527424,13.4605118 21.8639975,-2.13603071 43.2294894,0.345049387 Z"/>
+    <linearGradient id="deepin-browser64-h" x1="50%" x2="81.713%" y1="0%" y2="50%">
+      <stop offset="0%" stop-color="#336EFF"/>
+      <stop offset="100%" stop-color="#954FFF"/>
+    </linearGradient>
+    <linearGradient id="deepin-browser64-j" x1="50%" x2="54.602%" y1="0%" y2="82.155%">
+      <stop offset="0%" stop-color="#523DFF"/>
+      <stop offset="100%" stop-color="#A717FF"/>
+    </linearGradient>
+  </defs>
+  <g fill="none" fill-rule="evenodd" filter="url(#deepin-browser64-a)" transform="translate(2 2)">
+    <mask id="deepin-browser64-e" fill="#fff">
+      <use xlink:href="#deepin-browser64-b"/>
+    </mask>
+    <use fill="url(#deepin-browser64-c)" xlink:href="#deepin-browser64-b"/>
+    <g filter="url(#deepin-browser64-d)" mask="url(#deepin-browser64-e)">
+      <g transform="rotate(24 9.39 44.18)">
+        <mask id="deepin-browser64-i" fill="#fff">
+          <use xlink:href="#deepin-browser64-f"/>
+        </mask>
+        <use fill="url(#deepin-browser64-g)" xlink:href="#deepin-browser64-f"/>
+        <path fill="url(#deepin-browser64-h)" d="M6.6194961,24.1284444 C8.77170693,19.0713341 15.8453583,12.4355423 26.8669253,10.7715159 C37.8884923,9.10748956 46.1759337,13.5086872 51.4582133,19.2123061 C56.0918431,24.2155359 64.107734,36.9980862 57.9963018,50.615301 C55.9692356,55.1319176 50.6598838,62.1304044 42.0682463,71.6107613 L1.52428215,57.1294228 L29.8998585,37.2282317 C16.8883171,28.4950402 9.12819633,24.1284444 6.6194961,24.1284444 Z" mask="url(#deepin-browser64-i)"/>
+        <path fill="url(#deepin-browser64-j)" d="M4.70344959,27.0662712 C6.85335433,22.0117465 13.3658525,15.5818808 23.9302655,16.2739661 C34.4946785,16.9660513 41.559005,22.8140284 44.4784748,30.5668906 C46.9098621,37.0236147 46.9446558,47.0089868 40.8375425,56.9635323 C38.4613421,60.8367199 33.4497053,66.1302516 25.8026323,72.8441272 L-0.884416585,60.4454735 L27.4607554,40.5544575 C14.7952304,31.5623333 7.20946175,27.0662712 4.70344959,27.0662712 Z" mask="url(#deepin-browser64-i)"/>
+      </g>
+    </g>
+  </g>
+</svg>

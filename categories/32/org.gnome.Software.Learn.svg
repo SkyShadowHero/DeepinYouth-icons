@@ -1,12 +1,11 @@
-<svg width="32" height="32" version="1.1" viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg">
- <rect x="1" y="1" width="30" height="30" rx="8" ry="8" fill="#666666"/>
- <g transform="matrix(.2 0 0 .2 3.2 2.8)">
-  <path d="m64 4 60 100h-120z" fill="#f6f5f4"/>
-  <path d="m64 5.5039v90.496h8z" fill="#c0bfbc"/>
-  <path d="m69.879 72-5.8789 12 8 20h52l-18.773-31.875z" fill="#f6f5f4"/>
-  <path d="m64 5.5039v90.496h-8z" fill="#deddda"/>
-  <path d="m23.199 72-19.199 32h52l8-20-5.8789-12z" fill="#f6f5f4"/>
-  <path d="m58.121 72 5.8789 12v44l-8-24z" fill="#deddda"/>
-  <path d="m69.879 72-5.8789 12v44l8-24z" fill="#c0bfbc"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" version="1.1" viewBox="0 0 32 32">
+ <defs><linearGradient id="catGrad" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe98a"/><stop offset=".55" stop-color="#ffc24a"/><stop offset="1" stop-color="#f59a0c"/></linearGradient><filter id="catShadow" x="-20%" y="-20%" width="140%" height="150%" color-interpolation-filters="sRGB"><feDropShadow dx="0" dy="0.5000" stdDeviation="0.4500" flood-color="#0b1b2b" flood-opacity="0.28"/></filter></defs><g filter="url(#catShadow)"><g transform="matrix(.2 0 0 .2 3.2 2.8)">
+  <path d="m64 4 60 100h-120z" fill="url(#catGrad)"/>
+  <path d="m64 5.5039v90.496h8z" fill="url(#catGrad)"/>
+  <path d="m69.879 72-5.8789 12 8 20h52l-18.773-31.875z" fill="url(#catGrad)"/>
+  <path d="m64 5.5039v90.496h-8z" fill="url(#catGrad)"/>
+  <path d="m23.199 72-19.199 32h52l8-20-5.8789-12z" fill="url(#catGrad)"/>
+  <path d="m58.121 72 5.8789 12v44l-8-24z" fill="url(#catGrad)"/>
+  <path d="m69.879 72-5.8789 12v44l8-24z" fill="url(#catGrad)"/>
  </g>
-</svg>
+</g></svg>

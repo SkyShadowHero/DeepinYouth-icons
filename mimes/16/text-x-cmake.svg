@@ -1,1 +1,14 @@
-<svg width="16" xmlns="http://www.w3.org/2000/svg" height="16" viewBox="0 0 16 16"><defs><linearGradient id="c" x1="13.945" x2="1.994" gradientUnits="userSpaceOnUse"><stop stop-color="#42a603"/><stop offset="1" stop-color="#78da06"/></linearGradient><linearGradient id="b" y1="1.991" x1="7.97" y2="13.942" x2="1.994" gradientUnits="userSpaceOnUse"><stop stop-color="#197cf1"/><stop offset="1" stop-color="#20bcfa"/></linearGradient><linearGradient id="a" y1="13.942" x1="13.945" y2="1.991" x2="7.97" gradientUnits="userSpaceOnUse"><stop stop-color="#c61423"/><stop offset="1" stop-color="#dc2b41"/></linearGradient></defs><g fill-rule="evenodd"><path fill="url(#a)" d="M7.97 1.991l.878 9.948 5.098 2z"/><path fill="url(#b)" d="M7.97 1.991L1.995 13.942l6.512-5.876z"/><path fill="url(#c)" d="M5.619 10.671l-3.624 3.27h11.95zm-3.614 3.25l-.022.02h.012z"/></g></svg>
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="16px" height="16px" viewBox="0 0 16 16" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>mimetypes/16/text-x-cmake</title>
+    <defs>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-1">
+            <stop stop-color="#F33C3C" offset="0%"></stop>
+            <stop stop-color="#DC2121" offset="99.6278505%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="mimetypes/16/text-x-cmake" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <path d="M2,13 L2,3 C2,1.8954305 2.8954305,1 4,1 L12,1 C13.1045695,1 14,1.8954305 14,3 L14,13 C14,14.1045695 13.1045695,15 12,15 L4,15 C2.8954305,15 2,14.1045695 2,13 Z" id="path14361" fill="url(#linearGradient-1)"></path>
+        <path d="M8.83333333,9.66666667 L13,13 L8,3 L8.83333333,9.66666667 Z M3,13 L7.16666667,9.66666667 L8,3 L3,13 Z M3.55555556,13 L12.4444444,13 L8,10.5 L3.55555556,13 Z" id="path8142" fill="#FFFFFF"></path>
+    </g>
+</svg>

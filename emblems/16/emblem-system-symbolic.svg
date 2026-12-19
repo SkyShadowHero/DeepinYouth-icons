@@ -1,1 +1,8 @@
-../../actions/16/run-build.svg
+<svg width="16" height="16" version="1.1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16">
+ <style id="current-color-scheme" type="text/css">.ColorScheme-Text {
+            color:#232629;
+        }</style>
+ <rect width="16" height="16" rx="2" fill="#7f8c8d"/>
+ <path class="ColorScheme-Text" d="M2 0C.892 0 0 .892 0 2v12c0 1.108.892 2 2 2h12c1.108 0 2-.892 2-2V2c0-1.108-.892-2-2-2zm0 1h12c.554 0 1 .446 1 1v12c0 .554-.446 1-1 1H2c-.554 0-1-.446-1-1V2c0-.554.446-1 1-1z" fill="currentColor" fill-opacity=".6"/>
+ <path d="M7 2v1.102a5 5 0 0 0-1.754.73l-.781-.781-1.414 1.414.781.781A5 5 0 0 0 3.105 7H2v2h1.102a5 5 0 0 0 .73 1.754l-.781.781 1.414 1.414.781-.781A5 5 0 0 0 7 12.895V14h2v-1.102a5 5 0 0 0 1.754-.73l.781.781 1.414-1.414-.781-.781A5 5 0 0 0 12.895 9H14V7h-1.102a5 5 0 0 0-.73-1.754l.781-.781-1.414-1.414-.781.781A5 5 0 0 0 9 3.105V2zm1 2a4 4 0 1 1 0 8 4 4 0 0 1 0-8zm-1 2v4l3-2z" fill="#ffffff"/>
+</svg>

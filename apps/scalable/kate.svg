@@ -1,139 +1,200 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg width="512px" height="512px" viewBox="0 0 512 512" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
-    <title>apps/512/deepin-editor</title>
-    <defs>
-        <filter x="-8.4%" y="-8.4%" width="116.9%" height="116.9%" filterUnits="objectBoundingBox" id="filter-1">
-            <feOffset dx="0" dy="0" in="SourceAlpha" result="shadowOffsetOuter1"></feOffset>
-            <feGaussianBlur stdDeviation="10.5" in="shadowOffsetOuter1" result="shadowBlurOuter1"></feGaussianBlur>
-            <feColorMatrix values="0 0 0 0 0   0 0 0 0 0   0 0 0 0 0  0 0 0 0.2 0" type="matrix" in="shadowBlurOuter1" result="shadowMatrixOuter1"></feColorMatrix>
-            <feMerge>
-                <feMergeNode in="shadowMatrixOuter1"></feMergeNode>
-                <feMergeNode in="SourceGraphic"></feMergeNode>
-            </feMerge>
-        </filter>
-        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-2">
-            <stop stop-color="#F9C23B" offset="0%"></stop>
-            <stop stop-color="#FFCF41" offset="100%"></stop>
-        </linearGradient>
-        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-3">
-            <stop stop-color="#F2EFEB" offset="0%"></stop>
-            <stop stop-color="#FFFFFF" offset="100%"></stop>
-        </linearGradient>
-        <rect id="path-4" x="21.3333333" y="32.2384757" width="426.666667" height="394.666667" rx="64"></rect>
-        <filter x="-2.3%" y="-1.3%" width="104.7%" height="105.1%" filterUnits="objectBoundingBox" id="filter-5">
-            <feOffset dx="0" dy="5" in="SourceAlpha" result="shadowOffsetOuter1"></feOffset>
-            <feGaussianBlur stdDeviation="2.5" in="shadowOffsetOuter1" result="shadowBlurOuter1"></feGaussianBlur>
-            <feColorMatrix values="0 0 0 0 0.88627451   0 0 0 0 0.760784314   0 0 0 0 0.580392157  0 0 0 0.601555671 0" type="matrix" in="shadowBlurOuter1"></feColorMatrix>
-        </filter>
-        <rect id="path-6" x="21.3333333" y="32.2384757" width="426.666667" height="373.333333" rx="64"></rect>
-        <filter x="-2.3%" y="-1.3%" width="104.7%" height="105.4%" filterUnits="objectBoundingBox" id="filter-7">
-            <feOffset dx="0" dy="5" in="SourceAlpha" result="shadowOffsetOuter1"></feOffset>
-            <feGaussianBlur stdDeviation="2.5" in="shadowOffsetOuter1" result="shadowBlurOuter1"></feGaussianBlur>
-            <feColorMatrix values="0 0 0 0 0.88627451   0 0 0 0 0.760784314   0 0 0 0 0.580392157  0 0 0 0.601555671 0" type="matrix" in="shadowBlurOuter1"></feColorMatrix>
-        </filter>
-        <linearGradient x1="50%" y1="29.4042519%" x2="50%" y2="99.6827879%" id="linearGradient-8">
-            <stop stop-color="#FFFFFF" offset="0%"></stop>
-            <stop stop-color="#FFFFFF" offset="100%"></stop>
-        </linearGradient>
-        <linearGradient x1="100%" y1="50%" x2="4.0959436%" y2="51.1508481%" id="linearGradient-9">
-            <stop stop-color="#FFFFFF" offset="0%"></stop>
-            <stop stop-color="#E5A500" offset="100%"></stop>
-        </linearGradient>
-        <filter x="-14.3%" y="-50.0%" width="128.6%" height="200.0%" filterUnits="objectBoundingBox" id="filter-10">
-            <feGaussianBlur stdDeviation="10.6666667" in="SourceGraphic"></feGaussianBlur>
-        </filter>
-        <linearGradient x1="50%" y1="9.61333588%" x2="50%" y2="100%" id="linearGradient-11">
-            <stop stop-color="#22EFFF" offset="0%"></stop>
-            <stop stop-color="#00ADFF" offset="100%"></stop>
-        </linearGradient>
-        <path d="M85.3333333,21.5718091 L384,21.5718091 C419.346224,21.5718091 448,50.2255851 448,85.5718091 L448,128.238476 L448,128.238476 L21.3333333,128.238476 L21.3333333,85.5718091 C21.3333333,50.2255851 49.9871093,21.5718091 85.3333333,21.5718091 Z" id="path-12"></path>
-        <filter x="-0.6%" y="-2.3%" width="101.2%" height="104.7%" filterUnits="objectBoundingBox" id="filter-13">
-            <feOffset dx="0" dy="5" in="SourceAlpha" result="shadowOffsetInner1"></feOffset>
-            <feComposite in="shadowOffsetInner1" in2="SourceAlpha" operator="arithmetic" k2="-1" k3="1" result="shadowInnerInner1"></feComposite>
-            <feColorMatrix values="0 0 0 0 0.67703649   0 0 0 0 0.971034663   0 0 0 0 1  0 0 0 1 0" type="matrix" in="shadowInnerInner1"></feColorMatrix>
-        </filter>
-        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-14">
-            <stop stop-color="#FED115" offset="0%"></stop>
-            <stop stop-color="#FFD214" offset="100%"></stop>
-        </linearGradient>
-        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-15">
-            <stop stop-color="#FCE34E" offset="0%"></stop>
-            <stop stop-color="#FEE34A" offset="100%"></stop>
-        </linearGradient>
-        <polygon id="path-16" points="13.4624662 286.144853 143.976429 88.8337531 122.108246 73.4489607 0 267.635508"></polygon>
-        <filter x="-3.8%" y="-2.6%" width="107.6%" height="110.3%" filterUnits="objectBoundingBox" id="filter-17">
-            <feOffset dx="0" dy="11" in="SourceAlpha" result="shadowOffsetOuter1"></feOffset>
-            <feColorMatrix values="0 0 0 0 1   0 0 0 0 0.917910314   0 0 0 0 0.438001381  0 0 0 1 0" type="matrix" in="shadowOffsetOuter1"></feColorMatrix>
-        </filter>
-        <linearGradient x1="45.1047249%" y1="45.8012691%" x2="52.3027554%" y2="53.1863054%" id="linearGradient-18">
-            <stop stop-color="#FFBB16" offset="0%"></stop>
-            <stop stop-color="#FFD215" offset="100%"></stop>
-        </linearGradient>
-        <linearGradient x1="3.30483786%" y1="33.8185538%" x2="78.3430886%" y2="85.4984743%" id="linearGradient-19">
-            <stop stop-color="#EEEEEE" offset="0%"></stop>
-            <stop stop-color="#ADADAD" offset="100%"></stop>
-        </linearGradient>
-        <linearGradient x1="3.30483786%" y1="34.6468886%" x2="78.3430886%" y2="83.6812929%" id="linearGradient-20">
-            <stop stop-color="#FF7A4C" offset="0%"></stop>
-            <stop stop-color="#FF4800" offset="100%"></stop>
-        </linearGradient>
-        <linearGradient x1="100%" y1="50%" x2="0%" y2="50%" id="linearGradient-21">
-            <stop stop-color="#F00000" offset="0%"></stop>
-            <stop stop-color="#FF6E3B" offset="100%"></stop>
-        </linearGradient>
-        <path d="M201.230061,83.5739841 C224.044002,84.0140945 261.515969,75.5139692 261.494737,58.9968945 C261.473486,42.4798198 234.701867,29.0556456 201.698643,29.0130473 C168.695419,28.9706787 142.103742,40.713815 143.151116,57.8169165 C144.198491,74.920018 178.416119,83.1338737 201.230061,83.5739841 Z" id="path-22"></path>
-        <filter x="-2.1%" y="-4.6%" width="104.2%" height="118.3%" filterUnits="objectBoundingBox" id="filter-23">
-            <feOffset dx="0" dy="5" in="SourceAlpha" result="shadowOffsetOuter1"></feOffset>
-            <feColorMatrix values="0 0 0 0 1   0 0 0 0 0.862447599   0 0 0 0 0.862447599  0 0 0 0.5 0" type="matrix" in="shadowOffsetOuter1"></feColorMatrix>
-        </filter>
-        <linearGradient x1="0.976495452%" y1="36.7371475%" x2="50%" y2="78.2297753%" id="linearGradient-24">
-            <stop stop-color="#FDE8B9" offset="0%"></stop>
-            <stop stop-color="#FFC05C" offset="100%"></stop>
-        </linearGradient>
-    </defs>
-    <g id="apps/512/deepin-editor" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
-        <g id="编组" filter="url(#filter-1)" transform="translate(21.333333, 10.428191)">
-            <rect id="矩形" fill="url(#linearGradient-2)" x="0" y="10.9051424" width="469.333333" height="469.333333" rx="85.3333333"></rect>
-            <rect id="矩形" fill="#FFA000" x="21.3333333" y="32.2384757" width="426.666667" height="426.666667" rx="64"></rect>
-            <rect id="矩形" fill="#E2C294" x="21.3333333" y="32.2384757" width="426.666667" height="415.135135" rx="64"></rect>
-            <rect id="矩形" fill="#FFFFFF" x="21.3333333" y="32.2384757" width="426.666667" height="405.333333" rx="64"></rect>
-            <rect id="矩形" fill="url(#linearGradient-3)" x="21.3333333" y="32.2384757" width="426.666667" height="394.666667" rx="64"></rect>
-            <g id="矩形">
-                <use fill="black" fill-opacity="1" filter="url(#filter-5)" xlink:href="#path-4"></use>
-                <use fill="#E2C294" fill-rule="evenodd" xlink:href="#path-4"></use>
-            </g>
-            <rect id="矩形" fill="#FFFFFF" x="21.3333333" y="32.2384757" width="426.666667" height="384" rx="64"></rect>
-            <g id="矩形">
-                <use fill="black" fill-opacity="1" filter="url(#filter-7)" xlink:href="#path-6"></use>
-                <use fill="#E2C294" fill-rule="evenodd" xlink:href="#path-6"></use>
-            </g>
-            <rect id="矩形" fill="url(#linearGradient-8)" x="21.3333333" y="22.1483857" width="426.666667" height="373.333333" rx="64"></rect>
-            <rect id="矩形" fill="#EBEAEA" x="74.6666667" y="170.905142" width="320" height="21.3333333" rx="10.6666667"></rect>
-            <rect id="矩形备份" fill="#EBEAEA" x="74.6666667" y="245.571809" width="320" height="21.3333333" rx="10.6666667"></rect>
-            <rect id="矩形备份-2" fill="#EBEAEA" x="74.6666667" y="320.238476" width="320" height="21.3333333" rx="10.6666667"></rect>
-            <ellipse id="椭圆形" fill="url(#linearGradient-9)" filter="url(#filter-10)" cx="336" cy="341.571809" rx="112" ry="32"></ellipse>
-            <g id="矩形">
-                <use fill="url(#linearGradient-11)" fill-rule="evenodd" xlink:href="#path-12"></use>
-                <use fill="black" fill-opacity="1" filter="url(#filter-13)" xlink:href="#path-12"></use>
-            </g>
-            <rect id="矩形" fill="#0292FF" x="21.3333333" y="128.238476" width="426.666667" height="5.33333333"></rect>
-            <polygon id="矩形备份-3" fill="#5DCEFF" points="21.3333333 122.905142 448 122.905142 448 128.238476 21.3333333 128.238476"></polygon>
-            <g id="编组-8" transform="translate(213.333333, 0.000000)">
-                <polygon id="路径-5" fill="url(#linearGradient-14)" points="5.40788973 352.238421 0 267.635508 122.291571 73.7526039 216.083619 136.631292 83.7726961 316.085592"></polygon>
-                <g id="路径-15">
-                    <use fill="black" fill-opacity="1" filter="url(#filter-17)" xlink:href="#path-16"></use>
-                    <use fill="url(#linearGradient-15)" fill-rule="evenodd" xlink:href="#path-16"></use>
-                </g>
-                <polygon id="路径-15" fill="url(#linearGradient-18)" points="83.7726961 316.085592 216.083619 136.631292 188.511418 117.793872 56.8361894 313.001572"></polygon>
-                <path d="M209.826497,145.157142 C193.600765,148.653537 174.113797,142.578844 151.365592,126.933061 C128.617387,111.287278 117.004409,96.3209818 116.526657,82.034172 L137.063328,49.2917102 C145.602732,64.9445662 157.956131,78.546289 174.123523,90.0968786 C190.290915,101.647468 209.39552,110.352287 231.437335,116.211335 L209.826497,145.157142 Z" id="路径-20" fill="url(#linearGradient-19)"></path>
-                <path d="M227.634155,121.403401 C210.798485,124.243214 191.006547,117.84023 168.258342,102.194447 C145.510137,86.5486643 133.249263,71.8643356 131.475721,58.141461 L152.012392,25.3989992 C161.847587,40.4879201 174.848881,53.8076753 191.016273,65.3582649 C207.183665,76.9088545 226.593239,85.9419642 249.244993,92.4575942 L227.634155,121.403401 Z" id="路径-20备份" fill="url(#linearGradient-20)"></path>
-                <g id="椭圆形备份-17" transform="translate(202.307970, 56.301647) rotate(-325.000000) translate(-202.307970, -56.301647) ">
-                    <use fill="black" fill-opacity="1" filter="url(#filter-23)" xlink:href="#path-22"></use>
-                    <use fill="url(#linearGradient-21)" fill-rule="evenodd" xlink:href="#path-22"></use>
-                </g>
-                <path d="M5.40788973,352.238421 L0,267.635508 C8.44451466,279.763526 19.452344,290.254013 33.023488,299.106968 C46.594632,307.959923 63.5110347,313.619464 83.7726961,316.085592 L5.40788973,352.238421 Z" id="路径-9" fill="url(#linearGradient-24)"></path>
-                <path d="M5.40788973,352.238421 L3.63049858,323.949206 C6.7040014,327.602767 10.1303866,330.761038 13.909654,333.424019 C17.6889215,336.087 22.650941,338.747717 28.7957124,341.40617 L5.40788973,352.238421 Z" id="路径-9" fill="#563D23"></path>
-            </g>
-        </g>
-    </g>
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="48"
+   height="48"
+   viewBox="0 0 48 48"
+   version="1.1"
+   id="svg5"
+   inkscape:version="1.2.1 (9c6d41e410, 2022-07-14, custom)"
+   sodipodi:docname="kate.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview7"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="px"
+     showgrid="false"
+     inkscape:zoom="16.854167"
+     inkscape:cx="23.970334"
+     inkscape:cy="24"
+     inkscape:window-width="1920"
+     inkscape:window-height="1012"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg5" />
+  <defs
+     id="defs2">
+    <linearGradient
+       inkscape:collect="always"
+       id="linearGradient13862">
+      <stop
+         style="stop-color:#e6e6e6;stop-opacity:1;"
+         offset="0"
+         id="stop13858" />
+      <stop
+         style="stop-color:#b3b3b3;stop-opacity:1;"
+         offset="1"
+         id="stop13860" />
+    </linearGradient>
+    <linearGradient
+       inkscape:collect="always"
+       id="linearGradient10942">
+      <stop
+         style="stop-color:#cccccc;stop-opacity:1;"
+         offset="0"
+         id="stop10938" />
+      <stop
+         style="stop-color:#b3b3b3;stop-opacity:1;"
+         offset="1"
+         id="stop10940" />
+    </linearGradient>
+    <linearGradient
+       inkscape:collect="always"
+       id="linearGradient9482">
+      <stop
+         style="stop-color:#e6e6e6;stop-opacity:1;"
+         offset="0"
+         id="stop9478" />
+      <stop
+         style="stop-color:#ffffff;stop-opacity:1;"
+         offset="1"
+         id="stop9480" />
+    </linearGradient>
+    <linearGradient
+       inkscape:collect="always"
+       id="linearGradient5110">
+      <stop
+         style="stop-color:#ffffff;stop-opacity:1;"
+         offset="0"
+         id="stop5106" />
+      <stop
+         style="stop-color:#b3b3b3;stop-opacity:1;"
+         offset="1"
+         id="stop5108" />
+    </linearGradient>
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient5110"
+       id="linearGradient5112"
+       x1="37.078941"
+       y1="12.288808"
+       x2="20.276628"
+       y2="31.786217"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="matrix(1.0178574,0,0,1.0178574,0.3214259,-0.16071712)" />
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient5110"
+       id="linearGradient6572"
+       x1="26.609182"
+       y1="31.458633"
+       x2="25.756056"
+       y2="21.949287"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="matrix(1.0178574,0,0,1.0178574,0.3214259,-0.16071712)" />
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient9482"
+       id="linearGradient9484"
+       x1="13.481789"
+       y1="26.418924"
+       x2="37.078941"
+       y2="14.640833"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="matrix(1.0178574,0,0,1.0178574,0.3214259,-0.16071712)" />
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient10942"
+       id="linearGradient10944"
+       x1="26.245859"
+       y1="9.2360821"
+       x2="23.220625"
+       y2="16.559277"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="matrix(1.0178574,0,0,1.0178574,0.3214259,-0.16071712)" />
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient5110"
+       id="linearGradient12404"
+       x1="17.576595"
+       y1="12.781805"
+       x2="28.050064"
+       y2="10.215283"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="matrix(1.0178574,0,0,1.0178574,0.3214259,-0.16071712)" />
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient13862"
+       id="linearGradient13864"
+       x1="15.023741"
+       y1="11.6178"
+       x2="20.870384"
+       y2="17.389194"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="matrix(1.0178574,0,0,1.0178574,0.3214259,-0.16071712)" />
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient25654"
+       id="linearGradient903"
+       x1="16"
+       y1="15.943359"
+       x2="0"
+       y2="0"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="matrix(2.625,0,0,2.625,3.0000024,2.9999997)" />
+    <linearGradient
+       inkscape:collect="always"
+       id="linearGradient25654">
+      <stop
+         style="stop-color:#2a7fff;stop-opacity:1;"
+         offset="0"
+         id="stop25650" />
+      <stop
+         style="stop-color:#00ccff;stop-opacity:1;"
+         offset="1"
+         id="stop25652" />
+    </linearGradient>
+  </defs>
+  <circle
+     style="fill:url(#linearGradient903);fill-opacity:1;stroke-width:2.625;stroke-linecap:round;stroke-linejoin:round"
+     id="path318"
+     cx="24"
+     cy="24"
+     r="21" />
+  <path
+     style="fill:url(#linearGradient13864);fill-opacity:1;stroke-width:1.14299"
+     d="M 19.738868,17.903992 C 18.522549,13.866002 11.648947,14.845845 10.5,14.758179 c 1.289563,-0.640135 2.447627,-0.403386 5.106126,-2.329226 5.121414,-3.7099862 8.714539,-3.759298 11.429843,-2.285969 -7.423244,0.282188 -4.172635,4.420371 -3.079259,6.55128 -1.390453,0.403884 -3.585387,1.013573 -4.217842,1.209728 z"
+     id="path10" />
+  <path
+     style="fill:url(#linearGradient5112);fill-opacity:1;stroke-width:1.14299"
+     d="m 38.0625,12.347537 c -2.673117,3.530857 -7.117449,8.301289 -11.981513,8.929678 -4.864068,0.628382 -9.958288,-0.06774 -11.03243,3.554776 -0.989184,3.33602 2.947004,6.450697 6.555384,5.70002 3.854877,-0.80196 3.022356,-5.171189 0.913891,-8.146521 1.601579,-0.09183 0.659225,0.467221 3.375152,0.330313 l 1.764093,5.500599 c 1.012657,2.541866 3.481986,8.310884 3.950828,12.787157 -2.254598,-3.239715 -3.414223,-4.430307 -6.90832,-6.767538 -4.475708,-2.993841 -8.557639,-3.095194 -10.65562,-7.506039 -2.093452,-4.401318 1.134635,-7.571756 6.093071,-8.944776 7.08597,-1.962152 13.191474,-3.822449 17.925464,-5.437669 z"
+     id="path12" />
+  <path
+     style="fill:url(#linearGradient6572);fill-opacity:1;stroke-width:1.14299"
+     d="m 22.517834,22.38549 c 1.601578,-0.09183 1.303659,-0.06806 4.019583,-0.204963 C 30.585655,25.631214 31.927482,26.825163 39,31.859685 31.891171,31.351149 26.51244,29.044429 22.517834,22.38549 Z"
+     id="path14" />
+  <path
+     style="fill:url(#linearGradient12404);fill-opacity:1;stroke-width:1.14299"
+     d="m 10.5,14.758179 c 1.289563,-0.640135 2.454953,-1.167791 5.113453,-3.093632 5.121414,-3.7099855 10.543638,-2.9008885 13.25894,-1.427562 -7.423241,0.28219 -6.466778,1.761259 -6.494174,2.920759 C 17.446199,12.118139 16.006155,13.53262 10.5,14.758179 Z"
+     id="path16" />
+  <path
+     style="fill:url(#linearGradient10944);fill-opacity:1;stroke-width:1.14299"
+     d="m 28.872393,10.236985 c -7.423241,0.28219 -6.009057,4.326372 -4.915683,6.457278 -0.866252,0.251619 -1.234209,0.538268 -2.392206,0.844739 -4.672405,-8.325431 3.49438,-9.4085182 7.307889,-7.302017 z"
+     id="path18" />
+  <path
+     style="fill:url(#linearGradient9484);fill-opacity:1;stroke-width:1.14299"
+     d="M 15.380656,28.804033 C 11.748128,24.126708 12.875954,19.839528 19.988968,17.612054 27.008337,15.413896 33.32851,13.962755 38.0625,12.347537 25.287217,17.215195 8.8329503,20.467745 15.380656,28.804033 Z"
+     id="path20" />
 </svg>

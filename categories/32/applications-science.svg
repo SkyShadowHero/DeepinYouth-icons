@@ -1,15 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg width="32" height="32" version="1.1" viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg" xmlns:cc="http://creativecommons.org/ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:xlink="http://www.w3.org/1999/xlink">
- <metadata>
-  <rdf:RDF>
-   <cc:Work rdf:about="">
-    <dc:format>image/svg+xml</dc:format>
-    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:title/>
-   </cc:Work>
-  </rdf:RDF>
- </metadata>
- <defs>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:cc="http://creativecommons.org/ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:xlink="http://www.w3.org/1999/xlink" width="32" height="32" version="1.1" viewBox="0 0 32 32">
+ <defs><linearGradient id="catGrad" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8cf7be"/><stop offset=".55" stop-color="#2fe38a"/><stop offset="1" stop-color="#00b85c"/></linearGradient><filter id="catShadow" x="-20%" y="-20%" width="140%" height="150%" color-interpolation-filters="sRGB"><feDropShadow dx="0" dy="0.5000" stdDeviation="0.4500" flood-color="#0b1b2b" flood-opacity="0.28"/></filter></defs><defs>
   <linearGradient id="c" x2="0" y1="541.04" y2="538.61" gradientTransform="translate(-384.57 -515.81)" gradientUnits="userSpaceOnUse">
    <stop stop-color="#bd8d48" offset="0"/>
    <stop stop-color="#e8b971" offset="1"/>
@@ -33,10 +23,5 @@
    <stop stop-color="#555e63" offset="1"/>
   </linearGradient>
  </defs>
- <rect x="1" y=".99997" width="30" height="30" rx="8" ry="8" fill="url(#linearGradient863)"/>
- <path d="m9 22v1h14v-1l-5-8v-6h1v-1h-6v0.99973h1v6.0003z" fill-rule="evenodd" filter="url(#f)" opacity=".25"/>
- <path d="m9 22v1h14v-1l-5-8v-6h1v-1h-6v0.99973h1v6.0003z" fill="url(#b)" fill-rule="evenodd"/>
- <rect x="2" y="22.99" width="28" height="2" color="#000000" color-rendering="auto" filter="url(#e)" image-rendering="auto" opacity=".25" shape-rendering="auto"/>
- <rect x="2" y="22.99" width="28" height="2" color="#000000" color-rendering="auto" fill="url(#c)" image-rendering="auto" shape-rendering="auto"/>
- <path d="m14 16-3.7 6h11.4l-3.7-6h-2z" fill="url(#a)" fill-rule="evenodd"/>
-</svg>
+ <g filter="url(#catShadow)"><path d="m9 22v1h14v-1l-5-8v-6h1v-1h-6v0.99973h1v6.0003z" fill="url(#catGrad)" fill-rule="evenodd"/>
+ </g></svg>

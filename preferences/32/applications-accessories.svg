@@ -1,1 +1,47 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="32" height="32" viewBox="0 0 32 32"><defs><linearGradient id="a" x1="7.937" x2="7.937" y1="15.081" y2="1.852" gradientTransform="translate(.001 .015)scale(1.8897)" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#333"/><stop offset="1" stop-color="#424242"/></linearGradient></defs><image xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAB8AAAAfCAYAAAAfrhY5AAAACXBIWXMAAA7DAAAOwwHHb6hkAAAA GXRFWHRTb2Z0d2FyZQB3d3cuaW5rc2NhcGUub3Jnm+48GgAAAPdJREFUSMftl7GuwjAMRY9NXlk6 8P9fycBCaWsGbJTmwQIkMORKVqWo6rm+zWCLmVFKRATI61VZlD0ASXkmIjsgAXtgAHZvwBdgAs7A bGbLQ7h3m4DR6++DnV+Ak9ccKaTsxQQcHJzehJaKNBNwdDNoFnXZ8Scl/t0RGJ13g2dxJ+pqw1ER Ub9cNTp+lsBeRFT9YGgAzg0MgARcG8M14DQE5wbuF+4r6vAO7/AO7/CqcGvMtYAbsDY0cOcFfGoM nwBTM1t9rr40MBBj9NnM1vjnc8zUleEbjnLbZZZsqK+RwGZxiM0lFa6O/qy6sfzWrlZzS/VL/U9X YfxzIl867ocAAAAASUVORK5CYII=" width="31" height="31" x=".5" y="1" image-rendering="optimizeQuality" preserveAspectRatio="none"/><rect width="28" height="28" x="2" y="2" fill="url(#a)" rx="7" ry="7"/><path fill="#fff" d="M9 2C5.122 2 2 5.122 2 9v14c0 3.878 3.122 7 7 7h14c3.878 0 7-3.122 7-7V9c0-3.878-3.122-7-7-7zm0 .5h14c3.601 0 6.5 2.899 6.5 6.5v14c0 3.601-2.899 6.5-6.5 6.5H9A6.486 6.486 0 0 1 2.5 23V9c0-3.601 2.899-6.5 6.5-6.5" opacity=".06"/><path fill="#fff" d="M6 6.143v17.286C6 25 7.571 25 7.571 25h20.43zm3.929 8.542 7.45 6.386H9.93z" opacity=".35"/><path fill="#e6e6e6" fill-rule="evenodd" d="M15.472 13.607c.412.015.787.245.988.605l5.892 10.607.148 2.93-2.21-1.783-4.862-8.752V13.61c.015 0 .03-.004.044-.004z"/><path fill="#fff" d="M15.385 13.607a1.18 1.18 0 0 0-.988.605L8.505 24.82l-.148 2.93 2.21-1.783.829-1.49a9.4 9.4 0 0 0 4.033.917 9.43 9.43 0 0 0 9.428-9.43H22.5a7.07 7.07 0 0 1-7.071 7.072 7.1 7.1 0 0 1-2.885-.628l2.885-5.193V13.61q-.022-.002-.044-.004z"/><path fill="#ccc" d="M13.857 8.893v2.357h-.786c-1.571 0-1.571 1.571-1.571 1.571v3.929l2.75 2.75c.706.55 1.88.594 2.487-.13l2.62-2.62V12.82s0-1.571-1.571-1.571H17V8.893z"/><circle cx="15.429" cy="14.393" r="1.571" fill="#fff"/></svg>
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="64px" height="64px" viewBox="0 0 64 64" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>places/64/deepin-launcher</title>
+    <defs>
+        <filter x="-8.6%" y="-6.9%" width="117.2%" height="117.2%" filterUnits="objectBoundingBox" id="filter-1">
+            <feOffset dx="0" dy="1" in="SourceAlpha" result="shadowOffsetOuter1"></feOffset>
+            <feGaussianBlur stdDeviation="1.5" in="shadowOffsetOuter1" result="shadowBlurOuter1"></feGaussianBlur>
+            <feColorMatrix values="0 0 0 0 0   0 0 0 0 0   0 0 0 0 0  0 0 0 0.2 0" type="matrix" in="shadowBlurOuter1" result="shadowMatrixOuter1"></feColorMatrix>
+            <feMerge>
+                <feMergeNode in="shadowMatrixOuter1"></feMergeNode>
+                <feMergeNode in="SourceGraphic"></feMergeNode>
+            </feMerge>
+        </filter>
+        <linearGradient x1="36.374%" y1="10.403%" x2="36.374%" y2="93.072%" id="linearGradient-2">
+            <stop stop-color="#FFFFFF" offset="0%"></stop>
+            <stop stop-color="#C6D3D5" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="100%" y1="0%" x2="0%" y2="100%" id="linearGradient-3">
+            <stop stop-color="#ECD935" offset="0%"></stop>
+            <stop stop-color="#3BCAB9" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="0%" y1="0%" x2="100%" y2="100%" id="linearGradient-4">
+            <stop stop-color="#00B8E8" offset="0%"></stop>
+            <stop stop-color="#4B5EFF" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="0%" y1="0%" x2="100%" y2="100%" id="linearGradient-5">
+            <stop stop-color="#FFC823" offset="0%"></stop>
+            <stop stop-color="#FF2F78" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="81.903%" y1="0%" x2="0%" y2="100%" id="linearGradient-6">
+            <stop stop-color="#DE00C0" offset="0%"></stop>
+            <stop stop-color="#8720FF" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="places/64/deepin-launcher" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="deepin-launcher" filter="url(#filter-1)" transform="translate(3, 3)" fill-rule="nonzero">
+            <path d="M0,29 C0,12.9837143 12.9837143,0 29,0 C45.0162857,0 58,12.9837143 58,29 C58,45.0162857 45.0162857,58 29,58 C12.9837143,58 0,45.0162857 0,29 Z" id="路径" fill="url(#linearGradient-2)"></path>
+            <g id="编组" transform="translate(10.2218, 10.2218)">
+                <rect id="矩形" fill="url(#linearGradient-3)" transform="translate(7.7782, 18.7382) rotate(-45) translate(-7.7782, -18.7382)" x="2.27817459" y="13.2381746" width="11" height="11" rx="2"></rect>
+                <rect id="矩形" fill="url(#linearGradient-4)" transform="translate(18.7382, 29.6982) rotate(-45) translate(-18.7382, -29.6982)" x="13.2381746" y="24.1981746" width="11" height="11" rx="2"></rect>
+                <rect id="矩形" fill="url(#linearGradient-5)" transform="translate(18.7382, 7.7782) rotate(-45) translate(-18.7382, -7.7782)" x="13.2381746" y="2.27817459" width="11" height="11" rx="2"></rect>
+                <rect id="矩形" fill="url(#linearGradient-6)" transform="translate(29.6982, 18.7382) rotate(-45) translate(-29.6982, -18.7382)" x="24.1981746" y="13.2381746" width="11" height="11" rx="2"></rect>
+            </g>
+        </g>
+        <g id="Guide/64" transform="translate(2, 2)"></g>
+    </g>
+</svg>
