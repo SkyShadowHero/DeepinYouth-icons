@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg width="512px" height="512px" viewBox="0 0 512 512" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
-    <title>places/512/folder-open</title>
+    <title>places/512/folder</title>
     <defs>
         <filter x="-8.6%" y="-8.9%" width="117.2%" height="117.8%" filterUnits="objectBoundingBox" id="filter-1">
             <feOffset dx="0" dy="0" in="SourceAlpha" result="shadowOffsetOuter1"></feOffset>
@@ -31,26 +31,25 @@
         </radialGradient>
         <rect id="path-11" x="42.6666667" y="51.1390476" width="384" height="341.333333" rx="42.6666667"></rect>
         
-        <clipPath id="clip-back">
-            <use xlink:href="#path-8"></use>
-        </clipPath>
-        <clipPath id="clip-top-band">
-            <rect x="0" y="0" width="512" height="190"></rect>
-        </clipPath>
-        <filter x="0" y="100" width="512" height="70" filterUnits="userSpaceOnUse" id="filter-front-shadow" color-interpolation-filters="sRGB">
-            <feGaussianBlur in="SourceAlpha" stdDeviation="7" result="shadowBlur"></feGaussianBlur>
-            <feOffset in="shadowBlur" dx="0" dy="-2" result="shadowOffset"></feOffset>
-            <feFlood flood-color="#7A4300" flood-opacity="0.24" result="shadowColor"></feFlood>
-            <feComposite in="shadowColor" in2="shadowOffset" operator="in"></feComposite>
-        </filter>
+        <radialGradient cx="27.7048929%" cy="10.6803319%" fx="27.7048929%" fy="10.6803319%" r="115.445275%" gradientTransform="translate(0.277049,0.106803),scale(0.690476,1.000000),rotate(39.788798),translate(-0.277049,-0.106803)" id="radialGradient-13">
+            <stop stop-color="#FFFFFF" stop-opacity="0.978986833" offset="0%"></stop>
+            <stop stop-color="#FFFFFF" offset="100%"></stop>
+        </radialGradient>
+        <rect id="path-14" x="10.6666667" y="72.472381" width="448" height="309.333333" rx="42.6666667"></rect>
+        
+        
+        <linearGradient x1="50%" y1="11.7199853%" x2="50%" y2="34.9657571%" id="linearGradient-17">
+            <stop stop-color="#B7C2D2" stop-opacity="0" offset="0%"></stop>
+            <stop stop-color="#C97806" offset="100%"></stop>
+        </linearGradient>
         <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-18">
             <stop stop-color="#FFE167" offset="0%"></stop>
             <stop stop-color="#F9BF53" offset="100%"></stop>
         </linearGradient>
-        <path d="M85.333333,150 L442.666667,150 Q485.333333,150 482.869979,192.595497 L471.796687,384.07117 Q469.333333,426.666667 426.666667,426.666667 L42.666667,426.666667 Q0,426.666667 6.503044,384.498493 L36.163623,192.168174 Q42.666667,150 85.333333,150 Z" id="path-19"></path>
+        <path d="M42.6666667,96 L426.666667,96 C450.230816,96 469.333333,115.102517 469.333333,138.666667 L469.333333,373.333333 C469.333333,408.679557 440.679557,437.333333 405.333333,437.333333 L64,437.333333 C28.653776,437.333333 3.57224174e-14,408.679557 0,373.333333 L0,138.666667 C-2.885776e-15,115.102517 19.1025173,96 42.6666667,96 Z" id="path-19"></path>
         
     </defs>
-    <g id="places/512/folder-open" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+    <g id="places/512/folder" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
         <g id="文件夹备份" filter="url(#filter-1)" transform="translate(21.333333, 32.000000)">
             <g id="形状结合">
                 <use fill="#FF4655" fill-rule="evenodd" xlink:href="#path-2"></use>
@@ -68,11 +67,12 @@
                 <use fill="url(#radialGradient-10)" xlink:href="#path-11"></use>
                 
             </g>
-            <g clip-path="url(#clip-back)">
-                <g clip-path="url(#clip-top-band)">
-                    <use fill="#000000" filter="url(#filter-front-shadow)" xlink:href="#path-19"></use>
-                </g>
+            <g id="矩形" fill-rule="nonzero">
+                
+                <use fill="url(#radialGradient-13)" xlink:href="#path-14"></use>
+                
             </g>
+            <polygon id="矩形" fill="url(#linearGradient-17)" style="mix-blend-mode: multiply;" points="-3.90798505e-14 68.0228571 469.333333 68.0228571 469.333333 196.022857 -3.90798505e-14 196.022857"></polygon>
             <mask id="mask-20" fill="white">
                 <use xlink:href="#path-19"></use>
             </mask>
