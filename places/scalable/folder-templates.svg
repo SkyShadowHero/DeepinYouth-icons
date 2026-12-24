@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg width="512px" height="512px" viewBox="0 0 512 512" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
-    <title>places/512/inode-directory</title>
+    <title>places/512/folder-templates</title>
     <defs>
         <filter x="-8.6%" y="-8.9%" width="117.2%" height="117.8%" filterUnits="objectBoundingBox" id="filter-1">
             <feOffset dx="0" dy="0" in="SourceAlpha" result="shadowOffsetOuter1"></feOffset>
@@ -48,6 +48,11 @@
         </linearGradient>
         <path d="M42.6666667,96 L426.666667,96 C450.230816,96 469.333333,115.102517 469.333333,138.666667 L469.333333,373.333333 C469.333333,408.679557 440.679557,437.333333 405.333333,437.333333 L64,437.333333 C28.653776,437.333333 3.57224174e-14,408.679557 0,373.333333 L0,138.666667 C-2.885776e-15,115.102517 19.1025173,96 42.6666667,96 Z" id="path-19"></path>
         
+        <linearGradient gradientUnits="userSpaceOnUse" x1="12" y1="4" x2="12" y2="20" id="linearGradient-22">
+            <stop stop-color="#FFB640" offset="0%"></stop>
+            <stop stop-color="#CB7701" offset="100%"></stop>
+        </linearGradient>
+
     </defs>
     <g id="places/512/inode-directory" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
         <g id="文件夹备份" filter="url(#filter-1)" transform="translate(21.333333, 32.000000)">
@@ -79,6 +84,13 @@
             <g id="蒙版">
                 <use fill="url(#linearGradient-18)" fill-rule="evenodd" xlink:href="#path-19"></use>
                 
+            </g>
+        </g>
+        <!-- 装饰：templates -->
+        <g id="编组" transform="translate(106.000000, 143.333333) scale(12.5)" fill-rule="nonzero">
+            <g id="形状">
+                <path d="m16 13-0.57422 1.6133-1.5469-0.73438 0.73438 1.5469-1.6133 0.57422 1.6133 0.57422-0.73438 1.5469 1.5469-0.73438 0.57422 1.6133 0.57422-1.6133 1.5469 0.73438-0.73438-1.5469 1.6133-0.57422-1.6133-0.57422 0.73438-1.5469-1.5469 0.73438z" transform="translate(1,1)" fill="url(#linearGradient-22)"></path>
+                <path d="m8 4c-1.662 0-3 1.338-3 3v10c0 1.662 1.338 3 3 3h6v-1h-6c-1.108 0-2-0.892-2-2v-10c0-1.108 0.892-2 2-2h6v2c0 1.108 0.892 2 2 2h2v5h1v-6l-4-4z" fill="url(#linearGradient-22)"></path>
             </g>
         </g>
     </g>
